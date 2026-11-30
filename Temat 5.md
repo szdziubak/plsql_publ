@@ -212,7 +212,7 @@ Są to uporządkowane kolekcje o zdefiniowanym z góry maksymalnym rozmiarze.
 
 **Kluczowe cechy:**
 
-* **Indeksowanie**: Zawsze indeksowane kolejnymi liczbami całkowitymi, zaczynając od 1.
+* **Indeksowanie**: Liczby całkowite lub varchar.
 * **Rozmiar**: Mają stały, maksymalny rozmiar zadeklarowany podczas tworzenia typu[^3].
 * **Gęstość**: Zawsze są gęste. Nie można usuwać pojedynczych elementów, tworząc luki (można jedynie skrócić kolekcję od końca za pomocą `TRIM`)[^3].
 * **Inicjalizacja**: Wymagają inicjalizacji, podobnie jak tabele zagnieżdżone.
@@ -249,7 +249,7 @@ END;
 
 | Cecha | Tablica asocjacyjna (Associative Array) | Tabela zagnieżdżona (Nested Table) | VARRAY |
 | :-- | :-- | :-- | :-- |
-| **Typ indeksu** | `PLS_INTEGER` lub `VARCHAR2` | Tylko `PLS_INTEGER` (sekwencyjny od 1) | Tylko `PLS_INTEGER` (sekwencyjny od 1) |
+| **Typ indeksu** | `PLS_INTEGER` lub `VARCHAR2` | Tylko `PLS_INTEGER` (sekwencyjny od 1) | `PLS_INTEGER` lub `VARCHAR2` |
 | **Limit rozmiaru** | Brak | Brak | Zdefiniowany przy tworzeniu |
 | **Gęstość (luki)** | Może być rzadka (sparse) | Może stać się rzadka po operacji `DELETE` | Zawsze gęsta (dense) |
 | **Inicjalizacja** | Nie wymaga | Wymaga konstruktora | Wymaga konstruktora |
